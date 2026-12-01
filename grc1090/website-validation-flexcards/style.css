@@ -1,0 +1,434 @@
+html,
+body,
+div,
+applet,
+object,
+iframe,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p,
+blockquote,
+pre,
+a,
+abbr,
+acronym,
+address,
+big,
+cite,
+code,
+del,
+dfn,
+em,
+img,
+ins,
+kbd,
+q,
+s,
+samp,
+small,
+strike,
+strong,
+sub,
+sup,
+tt,
+var,
+b,
+u,
+i,
+center,
+dl,
+dt,
+dd,
+ol,
+ul,
+li,
+fieldset,
+form,
+label,
+legend,
+table,
+caption,
+tbody,
+tfoot,
+thead,
+tr,
+th,
+td,
+article,
+aside,
+canvas,
+details,
+embed,
+figure,
+figcaption,
+footer,
+header,
+hgroup,
+menu,
+nav,
+output,
+ruby,
+section,
+summary,
+time,
+mark,
+audio,
+video {
+    margin: 0;
+    padding: 0;
+    border: 0;
+    font-size: 100%;
+    font: inherit;
+}
+
+/*My edited version of the Eric Meyer’s reset tool. You may want to include this in all of your future CSS files. */
+body {
+font-family: sans-serif;
+background-color: rgb(243, 230, 203);
+
+}
+
+div.home-container {
+    background: url(sundaze-shadow.jpeg) center center fixed;
+    background-size: cover;
+    position: relative;
+    min-height: 100vh;
+    margin:auto;
+    background-color: rgb(243, 230, 203);
+    max-width: 60em;
+}
+
+div.container {
+    position: relative;
+    min-height: 100vh;
+    max-width: 60em;
+    margin:auto;
+    background-color: rgb(243, 230, 203);
+}
+
+/* >>> IMPORTANT: you have to change the wrap of the content of your home page (index) in a div with a class home-container to make it work. If you used a div with the class container on your home, you’ll only need to change the name of the class. And you need a div with the class container and all the other pages.  */
+
+
+main {
+    padding: 1em 1em 1em 1em;
+   
+}
+
+img {
+    width: 100%;
+    /*Please leave this line.*/
+    display: block;
+    
+   
+}
+
+header {
+    display: grid;
+    grid-template-columns: 1.5fr 2.5fr;
+    background: rgb(243, 230, 203);
+    padding: 0;
+}
+
+h1 {
+    width: 250px;
+    padding: .2em 0em .4em 1em
+}
+
+h2,
+h3,
+h4 {
+    font-weight: bold;
+    font-family: sans-serif;
+    margin: 0;
+}
+
+h2 {
+   font-family: "anago", sans-serif;
+font-weight: bold;
+font-style: normal;
+font-size: 45px;
+    color: rgb(246, 152, 30);
+    margin-top: 1em;
+    margin-bottom: .5em;
+    text-align: center;
+
+}
+
+h3 {
+    font-size: 20px;
+    margin: 1.5em 0 .5em ;
+     font-family: "anago", sans-serif;
+font-weight: bold;
+font-style: normal;
+
+  
+}
+
+
+nav ul {
+    text-align: right;
+    padding: 4em .5em 2em 0
+}
+
+nav ul li.selected a { 
+    background-color: rgb(246, 152, 30);
+
+ }
+a {
+    text-decoration: none;
+}
+
+ul li {
+    list-style-type: none;
+}
+
+figure {
+    margin-bottom: 0;
+}
+
+
+
+main.menu ul li {
+    margin: 1em 0 3em;
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    grid-template-rows: .5fr .5fr;
+}
+
+p {
+  
+    font-family: "anago", sans-serif;
+font-style: normal;
+
+    
+}
+
+p.about {
+    padding: 1em 1em 1em 1em
+}
+p.description {
+    grid-column: 1/5;
+    margin: 0 5em 0 0;
+}
+
+p.price {
+    grid-row: 1/2;
+    grid-column: 4;
+    color: rgb(57, 57, 57);
+    text-align: right;
+    margin-right: 2em;
+}
+
+
+
+nav ul li {
+    text-transform: uppercase;
+    font-family: "anago", sans-serif;
+font-weight: bold;
+font-style: normal;
+    font-weight:700;
+    margin-bottom: .5em;
+}
+
+nav ul li a {
+    display: inline-block;
+    background-color: rgb(255, 197, 55);
+    color: rgb(243, 230, 203);
+    padding: .35em .5em .35em;
+    
+}
+
+
+p.slogan {
+    font-size: 350%;
+    font-family: "anago", sans-serif;
+font-weight: bold;
+font-style: normal;
+    margin: .5em .5em .5em .5em;
+    color: rgb(250 250 250);
+    text-align: center;
+}
+
+nav ul li a:hover {background: rgb(246, 152, 30);
+transform: translateY(-2px);}
+
+p.hometext {
+    font-size: 175%;
+    font-family: "anago", sans-serif;
+font-weight: bold;
+font-style: normal;
+    margin: 0em .5em 1em .5em;
+    color: rgb(250 250 250);
+    text-align: center;
+}
+footer {
+    position: absolute;
+    width: 100%;
+    height: 3rem;
+    box-sizing: border-box;
+    padding: .9em 0 0 .5em;
+    background: rgb(246, 152, 30);
+    font-family: sans-serif;
+    margin: 0;
+    bottom: 0;
+}
+
+p.address {
+   color: rgb(250 250 250);
+
+    font-family: "anago", sans-serif;
+font-weight: bold;
+font-style: normal;
+margin-left: .5em;
+margin-top: 1em;
+text-align: center;
+}
+
+p.number {
+    color: rgb(250 250 250);
+font-family: "anago", sans-serif;
+font-weight: bold;
+font-style: normal;
+margin-left: .5em;
+margin-top: .5em;
+text-align: center;
+margin-bottom: 3em;
+}
+    
+p.addresscontact{color: rgb(0, 0, 0);
+
+    font-family: "anago", sans-serif;
+font-weight: bold;
+font-style: normal;
+margin-left: .5em;
+margin-top: 1em;
+text-align: center;}
+
+p.numbercontact{color: rgb(0, 0, 0);
+font-family: "anago", sans-serif;
+font-weight: bold;
+font-style: normal;
+margin-left: .5em;
+margin-top: .5em;
+text-align: center;}
+
+p.hours { text-align: center;}
+
+h3.hours{text-align: center;}
+
+
+footer p {
+    margin: 0;
+    
+}
+article {
+    max-width: 40em;
+    margin:auto;
+    margin-top: 1em;
+    margin-bottom: 3em;
+    line-height: 1.5em;
+}
+@media screen and (min-width: 60em) {
+
+
+header ul li {display:inline;}
+
+main.menu ul {
+    margin: 1em 0 3em 0;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+
+}
+
+
+ 
+  .cardphoto img {
+    display: block;
+    max-width: 100%; /* makes image responsive if needed but makes sure it doesn't stretch */
+  }
+ 
+  /* make the Section class cards here.  */
+ 
+  .cards {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-bottom: 50px;
+  }
+ 
+  /* make the card flex. The default is row so change flex direction to vertical. */
+  .card {
+    background-color: rgb(243, 230, 203);
+    display: flex;
+    flex-direction: column;
+    margin: 10px;
+    min-width: 150px;
+    max-width: 250px;
+    border-radius: 0.5rem;
+    border-style: solid;
+    border-width: 1px;
+    border-color: gray;
+    box-shadow: 0 0 2px 5px rgba(0, 0, 0, 0.1);
+    position: relative;
+    top: 0;
+    margin-bottom: 0em;
+  }
+  .card:hover {
+    transition: all 0.1s ease-in;
+    top: -2px;
+    box-shadow: 0 4px 5px rgba(0, 0, 0, 0.2);
+  }
+ 
+  .cardphoto {
+    max-height: 130px;
+    overflow: hidden;
+  }
+ 
+  .cardarticle {
+    padding: 1rem;
+    flex-grow: 1;
+  }
+ 
+  /* typography */
+  .cardh3 {
+    font-size: 1.75rem;
+    margin: 0;
+    color: rgb(246, 152, 30);
+    font-family: "anago", sans-serif;
+font-weight: bold;
+font-style: normal;
+text-align: center;
+margin-bottom: .5em;
+  }
+ 
+  .card p {
+    font-size: .9rem;
+    line-height: 1.5;
+    font-family: "anago", sans-serif;
+font-weight: normal;
+font-style: normal;
+text-align: center;
+
+  }
+ 
+  .card footer {
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: #ffffff;
+    text-transform: uppercase;
+    margin: 0;
+    text-align: center;
+  }
+
+  .cardh3 h3{
+      color:#000000;
+  }
+ 
+  .card p {
+      color: rgb(0, 0, 0);
+  }
